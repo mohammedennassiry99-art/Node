@@ -1,0 +1,86 @@
+
+        :root {
+            --gold: #D4AF37;
+            --gold-hover: #e5c045;
+            --bg-main: #f4f6f9;    /* رمادي فاتح جداً لراحة العين */
+            --card-bg: #ffffff;    /* أبيض ناصع للبطاقات */
+            --text-dark: #2b2b2b;  /* أسود ناعم للنصوص */
+            --border-light: #e9ecef; /* لون الحدود الفاتح */
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .text-gold { color: var(--gold) !important; }
+        .bg-gold { background-color: var(--gold) !important; color: #fff !important; }
+
+        /* تنسيق الأزرار */
+        .btn-gold {
+            background-color: var(--gold);
+            color: #fff; /* النص الأبيض يبدو أجمل هنا من الأسود */
+            font-weight: bold;
+            border: none;
+            transition: 0.3s;
+        }
+        .btn-gold:hover { background-color: var(--gold-hover); color: #fff; }
+        
+        .btn-outline-gold {
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            background: transparent;
+        }
+        .btn-outline-gold:hover { background-color: var(--gold); color: #fff; }
+
+        /* القائمة الجانبية (Sidebar) */
+        .sidebar {
+            background-color: var(--card-bg);
+            border-left: 1px solid var(--border-light);
+            min-height: 100vh;
+            box-shadow: -2px 0 10px rgba(0,0,0,0.02);
+        }
+        .nav-link {
+            color: #555; /* لون رمادي داكن للروابط */
+            border-radius: 8px;
+            margin-bottom: 5px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        .nav-link:hover, .nav-link.active {
+            background-color: rgba(212, 175, 55, 0.1); /* خلفية ذهبية شفافة */
+            color: var(--gold);
+        }
+
+        /* البطاقات الإحصائية */
+        .stat-card {
+            background-color: var(--card-bg);
+            border: none; /* أزلنا الحدود واعتمدنا على الظل */
+            border-right: 4px solid var(--gold); 
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04); /* ظل ناعم جداً */
+        }
+
+        /* تنسيق الجدول */
+        .custom-table-wrapper {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+            border: 1px solid var(--border-light);
+        }
+        .table { margin-bottom: 0; color: var(--text-dark); }
+        .table thead th { 
+            border-bottom: 2px solid var(--gold); 
+            color: #444; 
+            font-weight: bold;
+            background-color: #fdfdfd;
+        }
+        .table td, .table th { 
+            vertical-align: middle; 
+            border-bottom: 1px solid var(--border-light); 
+        }
+        .table tbody tr:hover { background-color: #fcfcfc; }
+   
